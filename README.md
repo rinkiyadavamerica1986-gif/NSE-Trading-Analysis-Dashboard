@@ -44,3 +44,11 @@ Finance and Accounting professional with 16 years of experience, currently pursu
 
 ## Project File
 Download the Excel workbook from this repository and open it in Microsoft Excel to explore the interactive dashboard.
+
+## Dashboard Preview
+
+![NSE Trading Dashboard](DASHBOARD%20ASSIGNMENT.png)
+
+
+
+
