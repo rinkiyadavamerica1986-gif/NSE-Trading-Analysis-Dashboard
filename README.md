@@ -47,7 +47,7 @@ Download the Excel workbook from this repository and open it in Microsoft Excel 
 
 ## Dashboard Preview
 
-![NSE Trading Dashboard](DASHBOARD%20ASSIGNMENT.png)
+Screenshot 2026-12-13 013846.png
 
 
 
