@@ -47,8 +47,7 @@ Download the Excel workbook from this repository and open it in Microsoft Excel 
 
 ## Dashboard Preview
 
-Screenshot 2026-12-13 013846.png
-
+<img width="1338" height="615" alt="Screenshot 2026-12-14 111332" src="https://github.com/user-attachments/assets/e3ec5835-66b1-4ace-aea9-6549b5676883" />
 
 
 
